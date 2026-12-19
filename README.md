@@ -19,7 +19,12 @@ Then visit <http://localhost:8000>.
 - Project filters, contact links, and copy-email button
 - Profile portrait in `assets/profile-photo.jpg`, with hover/focus language badges
 - Click-to-play AI-generated male voice introduction in `assets/intro-ai.wav`
+- Search and social metadata, Person structured data, `robots.txt`, and `sitemap.xml`
 - Keyboard skip link, focus styles, and reduced-motion support
+
+## Search indexing
+
+After publishing, add `https://emediongthomas.github.io/` as a property in Google Search Console and submit `https://emediongthomas.github.io/sitemap.xml`. Search engines decide when and whether to index the site; these files provide crawl and page information but do not guarantee rankings.
 
 ## Before publishing
 
